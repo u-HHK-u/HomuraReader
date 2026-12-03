@@ -283,3 +283,17 @@ docs/features.md           面向用户的功能细则（README 的详细补充�
 - `tests/`：解析、存储一致性、书库归属、排序、手势判定的可执行事实来源。
 - `.github/workflows/build.yml`：CI 与各平台打包参数。
 - `.trae/documents/`：Vue 3 迁移与进度记忆的历史笔记，可能滞后。
+
+## Agent skills
+
+### Issue tracker
+
+GitHub Issues：`wd6jbz96rp-star/HomuraReader`（origin，fork），用 `gh` CLI 操作。See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+五个规范 triage 标签，名称即角色名：`needs-triage` / `needs-info` / `ready-for-agent` / `ready-for-human` / `wontfix`。See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+single-context：根目录一份 `GLOSSARY.md`，架构决策放 `docs/adr/`。See `docs/agents/domain.md`.
